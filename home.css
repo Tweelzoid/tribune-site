@@ -7,6 +7,18 @@
   --amber-deep:#3D5246;
   --on-amber:#EAE0CF;
   --tv-accent:#E3913A;
+  --wall-light:#FBF7F1;
+  --wall-low:#E9E1D5;
+  --gold-1:#E8C987;
+  --gold-2:#B88C43;
+  --gold-3:#94692A;
+  --gold-hi:rgba(255,244,214,.85);
+  --gold-lo:rgba(92,60,18,.45);
+  --gold-edge:rgba(92,60,18,.35);
+  --liner:#141210;
+  --shadow-contact:rgba(40,28,16,.22);
+  --shadow-mid:rgba(40,28,16,.28);
+  --shadow-deep:rgba(40,28,16,.45);
   --ink:#1F1B17;
   --ink-soft:#4A423A;
   --rule:rgba(31,27,23,.14);
@@ -47,15 +59,26 @@ a{color:var(--amber-deep)}a:hover{color:var(--ink)}
 .store-sm small{font-size:8px}
 .store-sm strong{font-size:16px;margin-top:1px}
 
-/* Hero photo: wide crop on desktop, close crop on phones, photo first on phones */
-.hero{display:flex;flex-direction:column}
-.hero-photo{position:relative;width:100%;aspect-ratio:2368/1010;background:var(--peach)}
-.ph-tight{display:none}
-@media (max-width: 760px){
-  .hero-photo{order:-1;aspect-ratio:1/1}
-  .ph-wide{display:none}
-  .ph-tight{display:block}
-}
+/* Hero: the Frame hangs on the page's own wall, gold bezel as in the app's preview */
+.hero{display:flex;flex-direction:column;
+  background:radial-gradient(90% 70% at 50% 62%,var(--wall-light) 0%,var(--cream) 58%,var(--wall-low) 100%)}
+.wall{position:relative;padding:clamp(8px,2vw,24px) clamp(16px,6vw,96px) clamp(72px,10vw,140px)}
+.hang{position:relative;margin:0 auto;max-width:1040px}
+.hang::before{content:"";position:absolute;left:6%;right:6%;bottom:-5%;height:16%;border-radius:50%;
+  background:var(--shadow-deep);filter:blur(34px);opacity:.7;z-index:0}
+.bezel{position:relative;z-index:1;padding:2.4%;border-radius:3px;
+  background:linear-gradient(135deg,var(--gold-3) 0%,var(--gold-1) 22%,var(--gold-2) 48%,var(--gold-1) 70%,var(--gold-3) 100%);
+  box-shadow:
+    inset 0 1px 0 var(--gold-hi),inset 0 -2px 3px var(--gold-lo),
+    inset 0 0 0 1px var(--gold-edge),
+    0 1px 1px var(--shadow-contact),0 3px 6px var(--shadow-contact),
+    0 22px 40px -14px var(--shadow-mid),0 60px 110px -40px var(--shadow-deep)}
+.bezel::before{content:"";position:absolute;inset:.9%;border-radius:2px;pointer-events:none;
+  box-shadow:inset 0 0 0 1px var(--gold-lo),0 0 0 1px var(--gold-hi);opacity:.7}
+.bezel::after{content:"";position:absolute;inset:2.4%;border-radius:1px;pointer-events:none;
+  box-shadow:0 0 0 3px var(--liner),inset 0 2px 8px var(--shadow-mid)}
+.bezel img{display:block;width:100%;height:auto;border-radius:1px}
+@media (max-width:760px){.hero .wall{order:-1}.wall{padding:20px 14px 56px}}
 
 /* ---- The Gazette screen, as the app draws it (app fonts) ---- */
 .tv{container-type:inline-size;background:var(--tv-frame);padding:1.1%;border-radius:3px;--u:1cqi;box-shadow:0 40px 80px -40px rgba(0,0,0,.6);font-family:var(--tv-sans)}
