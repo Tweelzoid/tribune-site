@@ -1,26 +1,27 @@
-/* Gazette home page. Shared pages (help, privacy, press) keep style.css. */
+/* Gazette home page. Colours and type follow the app (Linen: warm paper, black ink, sage; Instrument Serif and Inter). Shared pages (help, privacy, press) keep style.css. */
 :root{
-  --cream:#FFF8F0;
-  --paper:#FBF3E8;
-  --peach:#FADCBD;
-  --amber:#E3913A;
-  --amber-deep:#9A5A17;
-  --on-amber:#18120C;
-  --ink:#18120C;
-  --ink-soft:#5A4D42;
-  --rule:#DDC8B0;
-  --rule-dark:rgba(233,228,218,.18);
-  --dark:#110E0C;
-  --on-dark:#E9E4DA;
-  --on-dark-soft:#A39B91;
+  --cream:#F3EDE4;
+  --paper:#E8E0D3;
+  --peach:#E8E0D3;
+  --amber:#4C6457;
+  --amber-deep:#3D5246;
+  --on-amber:#EAE0CF;
+  --tv-accent:#E3913A;
+  --ink:#1F1B17;
+  --ink-soft:#4A423A;
+  --rule:rgba(31,27,23,.14);
+  --rule-dark:rgba(234,224,207,.18);
+  --dark:#1F1B17;
+  --on-dark:#EAE0CF;
+  --on-dark-soft:#B3A99C;
   --tv-frame:#2A2622;
-  --strip-dark:rgba(17,14,12,.80);
-  --strip-light:rgba(255,250,243,.93);
+  --strip-dark:rgba(36,35,33,.93);
+  --strip-light:rgba(244,239,230,.95);
   --cal-1:#E3913A;
   --cal-2:#4F7FB8;
   --cal-3:#6C986C;
-  --display:"Libre Caslon Display", Georgia, serif;
-  --text:"Schibsted Grotesk", Arial, sans-serif;
+  --display:"Instrument Serif", Georgia, serif;
+  --text:"Inter", Arial, sans-serif;
   --tv-serif:"Instrument Serif", Georgia, serif;
   --tv-sans:"Inter", Arial, sans-serif;
 }
@@ -48,7 +49,7 @@ a{color:var(--amber-deep)}a:hover{color:var(--ink)}
 
 /* Hero photo: wide crop on desktop, close crop on phones, photo first on phones */
 .hero{display:flex;flex-direction:column}
-.hero-photo{position:relative;width:100%;aspect-ratio:920/520;background:var(--peach)}
+.hero-photo{position:relative;width:100%;aspect-ratio:2368/1010;background:var(--peach)}
 .ph-tight{display:none}
 @media (max-width: 760px){
   .hero-photo{order:-1;aspect-ratio:1/1}
@@ -74,8 +75,8 @@ a{color:var(--amber-deep)}a:hover{color:var(--ink)}
 .s-mast::before,.s-mast::after{content:"";flex:1;height:1px;background:currentColor;opacity:.35}
 .s-cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:calc(var(--u)*1.2)}
 .s-col{display:flex;flex-direction:column;gap:calc(var(--u)*.55);min-width:0;padding:calc(var(--u)*.7) calc(var(--u)*.8);border-radius:calc(var(--u)*.6)}
-.s-today{background:rgba(255,255,255,.07);box-shadow:inset 0 calc(var(--u)*.22) 0 var(--amber)}
-.strip-light .s-today{background:rgba(227,145,58,.14)}
+.s-today{background:rgba(255,255,255,.07);box-shadow:inset 0 calc(var(--u)*.22) 0 var(--tv-accent)}
+.strip-light .s-today{background:rgba(31,27,23,.06)}
 .s-head{display:flex;align-items:center;gap:calc(var(--u)*.6);padding-bottom:calc(var(--u)*.5);border-bottom:1px solid rgba(160,150,140,.35);white-space:nowrap;overflow:hidden}
 .s-dname{font-size:calc(var(--u)*.95);font-weight:600}
 .s-ico{width:calc(var(--u)*1.6);height:calc(var(--u)*1.6);flex:none}
@@ -139,7 +140,7 @@ a{color:var(--amber-deep)}a:hover{color:var(--ink)}
 .tvbit b{font-size:12px;font-weight:600}
 .tvbit em{font-style:normal;font-family:var(--tv-serif);font-size:30px;line-height:1}
 .tvbit small{font-size:11px;opacity:.75;white-space:nowrap}
-.tvbit .tdy{box-shadow:inset 0 2px 0 var(--amber);padding-top:6px;margin-top:-6px}
+.tvbit .tdy{box-shadow:inset 0 2px 0 var(--tv-accent);padding-top:6px;margin-top:-6px}
 
 /* FAQ: native disclosure rows */
 .faq{border-top:2px solid var(--ink)}
