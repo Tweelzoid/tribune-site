@@ -61,9 +61,11 @@ a{color:var(--amber-deep)}a:hover{color:var(--ink)}
 
 /* Hero: the Frame hangs on the page's own wall. Rendered in Blender on the page colour, so it blends in. */
 .hero{display:flex;flex-direction:column;background:var(--cream)}
-.wall{padding:0 clamp(0px,2vw,24px) clamp(24px,4vw,56px)}
-.hang{display:block;width:100%;max-width:1320px;height:auto;margin:clamp(-48px,-3vw,-8px) auto 0}
-@media (max-width:760px){.hero .wall{order:-1}.wall{padding:8px 0 24px}.hang{margin-top:0;width:128%;max-width:none;margin-left:-14%}}
+.wall{padding:0 clamp(0px,2vw,24px)}
+.hang{display:block;width:100%;max-width:880px;height:auto;margin:0 auto;-webkit-mask-image:radial-gradient(ellipse 70% 68% at 50% 50%,#000 62%,transparent 100%);mask-image:radial-gradient(ellipse 70% 68% at 50% 50%,#000 62%,transparent 100%)}
+.hero-copy{display:flex;flex-direction:column;align-items:center;text-align:center;gap:16px;padding-top:0;padding-bottom:clamp(56px,8vw,112px)}
+.hero-copy{position:relative;z-index:1}.hero-copy .h{margin-top:clamp(-36px,-2.6vw,-8px)}
+@media (max-width:760px){.wall{padding:8px 0 24px}.hang{margin-top:0;width:128%;max-width:none;margin-left:-14%}}
 
 /* ---- The Gazette screen, as the app draws it (app fonts) ---- */
 .tv{container-type:inline-size;background:var(--tv-frame);padding:1.1%;border-radius:3px;--u:1cqi;box-shadow:0 40px 80px -40px rgba(0,0,0,.6);font-family:var(--tv-sans)}
