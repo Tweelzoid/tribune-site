@@ -1,0 +1,126 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="apple-itunes-app" content="app-id=6838549478">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Gazette troubleshooting</title><link rel="stylesheet" href="style.css"><link rel="icon" href="favicon.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="description" content="Fixes for common Gazette problems: notifications, the TV's Allow prompt, morning updates, Shortcuts, Art Mode sleep and setup errors.">
+<link rel="canonical" href="https://gazettehome.com/troubleshooting.html">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://gazettehome.com/troubleshooting.html">
+<meta property="og:title" content="Gazette troubleshooting">
+<meta property="og:description" content="Fixes for common Gazette problems: notifications, the TV's Allow prompt, morning updates, Shortcuts, Art Mode sleep and setup errors.">
+<meta property="og:image" content="https://gazettehome.com/img/hero-wide.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:site_name" content="Gazette">
+<style>
+.toc{list-style:none;padding:0;margin:0 0 2rem}.toc li{margin:.35rem 0}
+.fix{border-top:1px solid rgba(0,0,0,.1);padding-top:1.2rem;margin-top:1.6rem}
+.fix ol{padding-left:1.3rem}.fix li{margin:.35rem 0}
+.why{color:#6b6258;font-size:.95em}
+</style>
+</head><body><main>
+<nav><a href="index.html">Gazette</a><a href="support.html">Help</a><a href="privacy.html">Privacy</a></nav>
+<h1>Troubleshooting</h1>
+<p>Most problems come down to one setting on the iPhone or the TV. Find yours below. Menu names on Samsung TVs vary a little by year; the closest match is fine.</p>
+<ul class="toc">
+<li><a href="#morning">My TV didn't update this morning</a></li>
+<li><a href="#notifications">I didn't allow notifications</a></li>
+<li><a href="#allow">I never saw "Allow" on the TV, or tapped Deny</a></li>
+<li><a href="#find">Gazette can't find my TV</a></li>
+<li><a href="#shortcuts">Make morning updates more reliable with Shortcuts</a></li>
+<li><a href="#sleep">The TV screen turns off after a few minutes</a></li>
+<li><a href="#errors">Setup shows an error or "TV closed the connection"</a></li>
+<li><a href="#events">An event isn't showing</a></li>
+<li><a href="#contact">Still stuck?</a></li>
+</ul>
+
+<section class="fix" id="morning">
+<h2>My TV didn't update this morning</h2>
+<p class="why">Gazette wakes up early each morning, wakes the TV over Wi-Fi and sends the new screen. The usual cause is that the TV couldn't be woken.</p>
+<ol>
+<li>On the TV, turn on <b>Power On with Mobile</b>: Settings › General (or Connection) › Network › Expert Settings › Power On with Mobile.</li>
+<li>If an Apple TV or another box is plugged in, its HDMI control can switch the Frame fully off. On the Frame, turn off <b>Auto Power Off</b> under Settings › General › External Device Manager › HDMI-CEC (Anynet+), or turn off the Apple TV's "Turn off your TV with Apple TV" setting.</li>
+<li>Make sure Gazette's <a href="#notifications">notifications are on</a>. They're what wake Gazette in the morning.</li>
+<li>Keep your iPhone on your home Wi-Fi overnight. Low Power Mode can delay the update.</li>
+<li>Still missing mornings? Add the <a href="#shortcuts">Shortcuts automation</a>.</li>
+</ol>
+</section>
+
+<section class="fix" id="notifications">
+<h2>I didn't allow notifications</h2>
+<p class="why">One quiet notification each morning is what lets Gazette update your TV while your phone is locked. Without it, the TV only updates when you open the app.</p>
+<ol>
+<li>Open iPhone <b>Settings › Notifications › Gazette</b>.</li>
+<li>Turn on <b>Allow Notifications</b>. You can leave sounds and banners off if you like.</li>
+<li>Open Gazette once so it can register for the morning update.</li>
+</ol>
+</section>
+
+<section class="fix" id="allow">
+<h2>I never saw "Allow" on the TV, or tapped Deny</h2>
+<p class="why">The first time Gazette connects, the TV asks whether to allow it. The prompt doesn't show in Art Mode, and if it's missed or denied, the TV quietly blocks Gazette from then on.</p>
+<ol>
+<li>On the TV, open <b>Settings › General (or Connection) › External Device Manager › Device Connection Manager</b>.</li>
+<li>Open <b>Device List</b>. If your iPhone or "Gazette" is there, delete it or set it to Allow.</li>
+<li>Set <b>Access Notification</b> to "First Time Only".</li>
+<li>Press the remote's power button once so the TV shows regular TV, not Art Mode.</li>
+<li>In Gazette, open Settings › <b>Run setup again</b>. When the TV asks, choose <b>Allow</b>.</li>
+</ol>
+</section>
+
+<section class="fix" id="find">
+<h2>Gazette can't find my TV</h2>
+<ol>
+<li>Put the iPhone and TV on the same Wi-Fi network (not a guest network or a separate "IoT" network).</li>
+<li>Turn on iPhone <b>Settings › Privacy &amp; Security › Local Network › Gazette</b>.</li>
+<li>Still not found? Type the TV's address in Gazette's Settings › Frame. Find it on the TV under Settings › General (or Connection) › Network › Network Status › IP Settings.</li>
+<li>A router that gives the TV a fixed address (a "DHCP reservation") stops it from changing later.</li>
+</ol>
+</section>
+
+<section class="fix" id="shortcuts">
+<h2>Make morning updates more reliable with Shortcuts</h2>
+<p class="why">Optional. A Shortcuts automation runs Gazette at an exact time every day, as a backup to the notification.</p>
+<ol>
+<li>Open the <b>Shortcuts</b> app and tap <b>Automation</b>, then <b>+</b> (New Automation).</li>
+<li>Choose <b>Time of Day</b>, pick a time such as 5:00 AM, and set it to repeat <b>Daily</b>.</li>
+<li>Choose <b>Run Immediately</b> (not "Run After Confirmation") and turn off "Notify When Run" if you like.</li>
+<li>Tap <b>Next</b>, search for <b>Gazette</b>, and pick <b>Update Frame</b>. Tap Done.</li>
+</ol>
+<p>Gazette's Settings › <b>Make it more reliable</b> walks through the same steps with pictures.</p>
+</section>
+
+<section class="fix" id="sleep">
+<h2>The TV screen turns off after a few minutes</h2>
+<p class="why">That's the Frame's own Art Mode power saving, not Gazette.</p>
+<ol>
+<li>In Art Mode, open the Art Mode menu, then <b>Art Mode Settings</b> (or Options).</li>
+<li>Set <b>Sleep After</b> to Off or a longer time.</li>
+<li>If the room is dark or still, the <b>motion and light sensors</b> can turn the screen off; adjust or turn them off in the same menu.</li>
+</ol>
+</section>
+
+<section class="fix" id="errors">
+<h2>Setup shows an error or "TV closed the connection"</h2>
+<ol>
+<li>Unplug the TV (or its One Connect box) for 60 seconds, plug it back in, and wait a minute.</li>
+<li>Update the TV: Settings › Support › Software Update › Update Now.</li>
+<li>Check the <a href="#allow">Device Connection Manager</a> steps above.</li>
+<li>In Gazette, tap <b>Run setup again</b>, and keep the app open on screen until it finishes.</li>
+</ol>
+</section>
+
+<section class="fix" id="events">
+<h2>An event isn't showing</h2>
+<ol>
+<li>In Gazette's Calendar card, check that the calendar the event lives in is turned on.</li>
+<li>Busy day? The TV shows a set number of events per day; choose Most under Design › Detail to see up to 7.</li>
+<li>Events that last more than three weeks (a school term, for example) are left off so they don't fill every day.</li>
+</ol>
+</section>
+
+<section class="fix" id="contact">
+<h2>Still stuck?</h2>
+<p>In Gazette, open Settings › Troubleshooting › <b>Send log to the developer</b>, then email <a href="mailto:hello@nearfuturelab.co">hello@nearfuturelab.co</a> with your TV model and year. A photo of the TV helps.</p>
+</section>
+
+<footer>Gazette is made by Near Future Lab, an independent studio. It is not affiliated with, endorsed by or sponsored by Samsung. Samsung and The Frame are trademarks of Samsung Electronics Co., Ltd.</footer>
+</main><!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "4b6e6ff263d44ce280bfae6735e726a4"}'></script><!-- End Cloudflare Web Analytics -->
+</body></html>
