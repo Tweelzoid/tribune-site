@@ -23,10 +23,14 @@
 <li><a href="#morning">My TV didn't update this morning</a></li>
 <li><a href="#notifications">I didn't allow notifications</a></li>
 <li><a href="#allow">I never saw "Allow" on the TV, or tapped Deny</a></li>
+<li><a href="#approval">It worked before, now it says "TV approval timed out"</a></li>
 <li><a href="#find">Gazette can't find my TV</a></li>
+<li><a href="#network">I didn't allow Local Network</a></li>
+<li><a href="#calendar">My calendar isn't showing</a></li>
+<li><a href="#location">The weather is for the wrong town, or missing</a></li>
 <li><a href="#shortcuts">Make morning updates more reliable with Shortcuts</a></li>
 <li><a href="#sleep">The TV screen turns off after a few minutes</a></li>
-<li><a href="#errors">Setup shows an error or "TV closed the connection"</a></li>
+<li><a href="#errors">The TV shows an error, "TV error -2" or "-11", or "TV closed the connection"</a></li>
 <li><a href="#events">An event isn't showing</a></li>
 <li><a href="#contact">Still stuck?</a></li>
 </ul>
@@ -65,6 +69,18 @@
 </ol>
 </section>
 
+<section class="fix" id="approval">
+<h2>It worked before, now it says "TV approval timed out"</h2>
+<p class="why">The TV is asking for permission again and nobody can see the question, often because it's in Art Mode. This usually happens when Access Notification is set to ask every time, after a TV software update or reset, or with a new iPhone.</p>
+<ol>
+<li>On the TV, open <b>Settings › General (or Connection) › External Device Manager › Device Connection Manager</b>.</li>
+<li>Set <b>Access Notification</b> to <b>"First Time Only"</b>.</li>
+<li>Open <b>Device List</b> and set your iPhone or "Gazette" to <b>Allow</b>. If it isn't listed, that's fine.</li>
+<li>Press the remote's power button once so the TV shows regular TV, not Art Mode.</li>
+<li>In Gazette, tap <b>Send now</b>. If the TV asks, choose <b>Allow</b>. From then on it won't ask again.</li>
+</ol>
+</section>
+
 <section class="fix" id="find">
 <h2>Gazette can't find my TV</h2>
 <ol>
@@ -72,6 +88,37 @@
 <li>Turn on iPhone <b>Settings › Privacy &amp; Security › Local Network › Gazette</b>.</li>
 <li>Still not found? Type the TV's address in Gazette's Settings › Frame. Find it on the TV under Settings › General (or Connection) › Network › Network Status › IP Settings.</li>
 <li>A router that gives the TV a fixed address (a "DHCP reservation") stops it from changing later.</li>
+</ol>
+</section>
+
+<section class="fix" id="network">
+<h2>I didn't allow Local Network</h2>
+<p class="why">Gazette talks to your TV directly over your home Wi-Fi, so it needs Local Network access. Without it, Gazette can't find or update the TV.</p>
+<ol>
+<li>Open iPhone <b>Settings › Privacy &amp; Security › Local Network</b>.</li>
+<li>Turn on <b>Gazette</b>.</li>
+<li>Open Gazette again and tap <b>Send now</b>.</li>
+</ol>
+</section>
+
+<section class="fix" id="calendar">
+<h2>My calendar isn't showing</h2>
+<p class="why">Gazette reads your calendars on your iPhone and only sends the day's screen to your TV. Events never leave your home.</p>
+<ol>
+<li>Open iPhone <b>Settings › Apps › Gazette › Calendars</b> (on older iPhones, <b>Settings › Privacy &amp; Security › Calendars › Gazette</b>).</li>
+<li>Choose <b>Full Access</b>. "Add Events Only" isn't enough for Gazette to read them.</li>
+<li>Google or Outlook calendar? Add the account in iPhone <b>Settings › Apps › Calendar › Calendar Accounts</b> and turn on Calendars, then it shows up in Gazette.</li>
+<li>In Gazette's <b>Content › Calendar</b> card, turn on the calendars you want.</li>
+</ol>
+</section>
+
+<section class="fix" id="location">
+<h2>The weather is for the wrong town, or missing</h2>
+<p class="why">Gazette uses your location once, to find your town for the weather. It doesn't track you, and you can type a town instead.</p>
+<ol>
+<li>In Gazette's <b>Content › Weather</b> card, tap <b>Use my location</b>, or type a <b>ZIP code or city</b>.</li>
+<li>If Use my location does nothing, open iPhone <b>Settings › Apps › Gazette › Location</b> and choose <b>While Using the App</b>. Or just type your ZIP code.</li>
+<li>Family away? Tap <b>Add more locations</b> to show their weather too.</li>
 </ol>
 </section>
 
@@ -98,11 +145,13 @@
 </section>
 
 <section class="fix" id="errors">
-<h2>Setup shows an error or "TV closed the connection"</h2>
+<h2>The TV shows an error, "TV error -2" or "-11", or "TV closed the connection"</h2>
+<p class="why">The TV refused the picture. Usually it was still starting up, or it is short on space or needs an update. "Send now" often works a minute later.</p>
 <ol>
 <li>Unplug the TV (or its One Connect box) for 60 seconds, plug it back in, and wait a minute.</li>
 <li>Update the TV: Settings › Support › Software Update › Update Now.</li>
-<li>Check the <a href="#allow">Device Connection Manager</a> steps above.</li>
+<li>Check the <a href="#approval">Device Connection Manager</a> steps above.</li>
+<li>Many saved pictures? Delete old ones in the TV's Art Mode <b>My Photos</b> (or SmartThings › Art Store › My Photos). Gazette removes its own older screens, but other apps' pictures stay.</li>
 <li>In Gazette, tap <b>Run setup again</b>, and keep the app open on screen until it finishes.</li>
 </ol>
 </section>
