@@ -189,3 +189,8 @@ a{color:var(--amber-deep)}a:hover{color:var(--ink)}
 .tv .s-today .s-ev{font-weight:500}
 .tv .s-dname{font-weight:500}.tv .s-today .s-dname{font-weight:700}
 .tv .s-wx{opacity:.7}
+
+/* Until launch (app-store.js LIVE=false) Apple's badge rules: no App Store badge; show "coming soon" text instead. */
+html:not(.gz-live) .store{display:none!important}
+html.gz-live .soon{display:none!important}
+.soon{font-weight:600}

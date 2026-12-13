@@ -20,6 +20,7 @@
   var ct = (fromAd || "site-" + page).toLowerCase().replace(/[^a-z0-9_-]/g, "-").slice(0, 40);
 
   if (!LIVE) return;
+  document.documentElement.classList.add("gz-live"); // shows the badges, hides "coming soon" (home.css)
   var url = "https://apps.apple.com/app/apple-store/id" + APP_ID + "?mt=8&ct=" + encodeURIComponent(ct) +
             (PROVIDER_TOKEN ? "&pt=" + PROVIDER_TOKEN : "");
   document.querySelectorAll("[data-app-store]").forEach(function (a) { a.href = url; });
