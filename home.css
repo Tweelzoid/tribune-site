@@ -164,3 +164,28 @@ a{color:var(--amber-deep)}a:hover{color:var(--ink)}
 @media (max-width: 760px){.steps li{grid-template-columns:minmax(0,1fr)}}
 @media (prefers-reduced-motion: reduce){.store{transition:none}.store:hover{transform:none}}
 .req-note{flex-basis:100%;margin:0;font-size:13px;color:var(--ink-soft)}
+
+/* Dec 7 preview: match the TV screen in build 139.
+   No box behind the four days (a soft shade from the bottom of the painting instead), hairlines under the
+   masthead, today in its own soft-cornered box with no accent line, dinners left-aligned under a hairline. */
+.tv .strip{background:none;border-radius:0;padding:calc(var(--u)*1) calc(var(--u)*.4) calc(var(--u)*.6)}
+.tv .strip::before{content:"";position:absolute;z-index:-1;left:-3%;right:-3%;bottom:-12%;height:165%;
+  background:linear-gradient(to top,rgba(10,8,6,.72) 0%,rgba(10,8,6,.55) 55%,rgba(10,8,6,0) 100%);pointer-events:none}
+.tv .strip.strip-light::before{background:linear-gradient(to top,rgba(250,246,238,.86) 0%,rgba(250,246,238,.7) 55%,rgba(250,246,238,0) 100%)}
+.tv .strip{isolation:isolate}
+.s-mast{margin-bottom:calc(var(--u)*.6)}
+.s-cols{border-top:1px solid rgba(160,150,140,.35);padding-top:calc(var(--u)*.6)}
+.s-today{background:rgba(0,0,0,.5);box-shadow:inset 0 0 0 1px rgba(255,255,255,.08);border-radius:calc(var(--u)*.9)}
+.strip-light .s-today{background:rgba(255,253,249,.92);box-shadow:none}
+.s-din{justify-content:flex-start}
+.tvbit .tdy{box-shadow:none;background:rgba(255,255,255,.08);border-radius:6px;padding:6px 8px;margin:-6px -8px}
+/* Dec 7 preview, round 2: TV mockups closer to the real screen */
+.tv .s-col{gap:calc(var(--u)*.5)}
+.tv .s-today{padding:calc(var(--u)*.8) calc(var(--u)*.9) calc(var(--u)*.7);margin:calc(var(--u)*-.2) 0}
+.tv .s-head{border-bottom-color:rgba(200,190,180,.28)}
+.tv .s-din{border-top-color:rgba(200,190,180,.28);justify-content:flex-start;gap:calc(var(--u)*.7)}
+.tv .s-ico{width:calc(var(--u)*1.5);height:calc(var(--u)*1.5);opacity:.9}
+.s-more span:last-child{opacity:.65}
+.tv .s-today .s-ev{font-weight:500}
+.tv .s-dname{font-weight:500}.tv .s-today .s-dname{font-weight:700}
+.tv .s-wx{opacity:.7}

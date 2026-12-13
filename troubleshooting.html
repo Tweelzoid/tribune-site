@@ -25,6 +25,7 @@
 <li><a href="#allow">I never saw "Allow" on the TV, or tapped Deny</a></li>
 <li><a href="#approval">It worked before, now it says "TV approval timed out"</a></li>
 <li><a href="#find">Gazette can't find my TV</a></li>
+<li><a href="#address">It works when I open the app, but not in the morning</a></li>
 <li><a href="#network">I didn't allow Local Network</a></li>
 <li><a href="#calendar">My calendar isn't showing</a></li>
 <li><a href="#location">The weather is for the wrong town, or missing</a></li>
@@ -91,6 +92,16 @@
 </ol>
 </section>
 
+<section class="fix" id="address">
+<h2>It works when I open the app, but not in the morning</h2>
+<p class="why">Your router may be giving the TV a new address every few days. Gazette finds it again when you open the app, but the early-morning update looks where the TV was last time.</p>
+<ol>
+<li>Open your router's app or settings page (for example eero, Google Home, Nest Wifi, Orbi or your internet provider's app).</li>
+<li>Find your Frame in the list of devices. It may be called "Samsung" or "SAMSUNG OCF TV".</li>
+<li>Choose <b>Reserve IP</b>, <b>IP reservation</b> or <b>Fixed address</b> (the name depends on the router).</li>
+<li>Open Gazette once and tap <b>Send now</b>, so it learns the reserved address.</li>
+</ol>
+</section>
 <section class="fix" id="network">
 <h2>I didn't allow Local Network</h2>
 <p class="why">Gazette talks to your TV directly over your home Wi-Fi, so it needs Local Network access. Without it, Gazette can't find or update the TV.</p>
