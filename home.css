@@ -194,3 +194,5 @@ a{color:var(--amber-deep)}a:hover{color:var(--ink)}
 html:not(.gz-live) .store{display:none!important}
 html.gz-live .soon{display:none!important}
 .soon{font-weight:600}
+.req-btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border:1px solid var(--ink);border-radius:4px;background:var(--ink);color:var(--cream);font:600 16px var(--text);text-decoration:none;white-space:nowrap}
+.req-btn:hover{background:var(--amber-deep);border-color:var(--amber-deep);color:var(--cream)}

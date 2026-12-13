@@ -200,24 +200,9 @@
       <details>
         <summary>Which TVs does Gazette work with?</summary>
         <div class="ans">
-          <p>Samsung The Frame, 2019 and newer. Other Samsung TVs with Art Mode are coming soon: yes, we're working on it now.</p>
-                    <form class="req" id="tv-request" action="mailto:hello@nearfuturelab.co" method="get">
-            <label>TV brand
-              <select name="brand">
-                <option>Samsung</option>
-                <option>Hisense</option>
-                <option>TCL</option>
-                <option>LG</option>
-                <option>Sony</option>
-                <option>Other</option>
-              </select>
-            </label>
-            <label>Model or name
-              <input type="text" name="model" placeholder="e.g. CanvasTV 65">
-            </label>
-                        <button type="submit">Request my TV</button>
-            <p class="req-note">Opens an email to us with your TV filled in.</p>
-          </form>
+          <p><strong>Works today:</strong> Samsung The Frame, 2019 and newer.</p>
+          <p><strong>Coming soon:</strong> other Samsung TVs with Art Mode, such as the Neo QLED, QLED and OLED models that have Art Mode. Yes, we're working on it now.</p>
+          <p class="req"><a class="req-btn" href="https://tally.so/r/yXldWd?from=tvs" target="_blank" rel="noopener">Join the interest list</a><span class="req-note">We'll email you once, when Gazette works with your TV.</span></p>
         </div>
       </details>
       <details>
@@ -242,7 +227,7 @@
       </details>
       <details>
         <summary>Is there an Android version?</summary>
-        <div class="ans"><p>Yes, we're working on it now. Today Gazette runs on iPhone.</p></div>
+        <div class="ans"><p>Yes, we're working on it now. Today Gazette runs on iPhone.</p><p class="req"><a class="req-btn" href="https://tally.so/r/yXldWd?from=android" target="_blank" rel="noopener">Join the interest list</a><span class="req-note">We'll email you once, when Gazette is on Android.</span></p></div>
       </details>
       <details>
         <summary>What does it cost?</summary>
@@ -303,16 +288,6 @@
 </div>
 
 <script src="app-store.js"></script>
-<script>
-// "Request my TV": open an email with the TV filled in (no server needed).
-document.getElementById("tv-request").addEventListener("submit", function (e) {
-  e.preventDefault();
-  var f = e.target, brand = f.brand.value, model = f.model.value.trim();
-  var subject = "TV request: " + brand + (model ? " " + model : "");
-  var body = "Please let me know when Gazette works with my TV.\n\nBrand: " + brand + "\nModel: " + (model || "not sure");
-  location.href = "mailto:hello@nearfuturelab.co?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
-});
-</script>
 
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "4b6e6ff263d44ce280bfae6735e726a4"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
